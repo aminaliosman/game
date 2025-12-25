@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  background-color: #0171f8;
+}
+
+.navbar {
+  background-image: url("./image.png");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  padding: 225px 0px;
+
+  border-radius: 0 0 150px 150px;
+  overflow: hidden;
+
+  background-color: #0171f8;
+}
+
+.header,
+.container {
+  background-color: #0171f8;
+}
+.menu {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  text-decoration: none;
+  color: white;
+}
+
+.itemul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+a {
+  text-decoration: none;
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 500;
+}
+.container {
+  max-width: 1320px;
+  margin: auto;
+}
+
+.sign {
+  padding: 10px;
+  margin: 15px;
+  border-radius: 20px;
+  background-color: #ee626b;
+}
+
+li:first-child:hover,
+li:nth-child(2):hover,
+li:nth-child(3):hover,
+li:nth-child(4):hover {
+  overflow: hidden;
+  background-color: grey;
+  transition: 1s ease-in;
+  border-radius: 20px;
+}
+
+h6 {
+  margin-top: 70px;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #fff;
+  font-weight: 500;
+}
+
+h2 {
+  margin-top: 20px;
+  font-weight: bolder;
+  color: #fff;
+}
+
+h2::after {
+  background-image: url("https://templatemo.com/templates/templatemo_589_lugx_gaming/assets/images/caption-dec.png");
+  width: 202px;
+  height: 12px;
+  left: 125px;
+  bottom: 0;
+}
+
+p {
+  margin-top: 40px;
+  width: 800px;
+  color: #fff;
+}
+
+.search {
+  margin-top: 70px;
+}
+
+.type {
+  border-radius: 100px;
+  padding: 20px 20px 20px 20px;
+  width: 300px;
+}
+
+button {
+  padding: 20px 20px 20px 20px;
+  height: 60px;
+  font-size: 15px;
+  border-radius: 100px;
+  background-color: #ee626b;
+  color: white;
+}
+
+button:hover {
+  background-color: #0171f8;
+  transition: all 0.3s;
+}
+
+.game {
+  float: inline-end;
+  display: flex;
+  border-radius: 3px;
+  margin-top: -400px;
+}
